@@ -1,4 +1,4 @@
-[![together2ai · AI Systems — Learn together. Build in the open.](./assets/cover-en.webp)](https://together2ai.com/#home)
+[![together2ai — Explore AI systems through short articles and reproducible experiments, from GPU memory access to LLM inference.](./assets/home-en.webp)](https://together2ai.com/?lang=en#home)
 
 <p align="center"><a href="#zh">简体中文</a> · <a href="#en">English</a></p>
 
