@@ -1,4 +1,4 @@
-[![AI 同路人 · together2ai](./assets/cover.webp)](https://together2ai.com/#home)
+[![together2ai · AI Systems — Learn together. Build in the open.](./assets/cover-en.webp)](https://together2ai.com/#home)
 
 <p align="center"><a href="#zh">简体中文</a> · <a href="#en">English</a></p>
 
